@@ -9,6 +9,7 @@
 <br/><br/>
 
 <a href="https://bugrayetis.github.io/normal-mod#proje-fit-weekend-2026"><img src="https://img.shields.io/badge/🔍_Açıklama,_Ön_İzleme_ve_İçerik_İçin-Portfolyoma_Göz_At_→-6c63ff?style=for-the-badge" alt="Portfolyoda incele" /></a>
+<a href="https://bugrayetis.github.io/projeler/fit-weekend-2026/index.html"><img src="https://img.shields.io/badge/🔗_Canlı_Site-Siteye_Git_→-00b894?style=for-the-badge" alt="Canlı siteyi aç" /></a>
 
 </div>
 
